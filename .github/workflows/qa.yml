@@ -30,7 +30,7 @@ jobs:
           python -m pip install -r requirements.txt
 
       - name: Validate Python syntax
-        run: python -m compileall -q demoqa features
+        run: python -m compileall -q desafio_qa features
 
       - name: Execute test suite
         run: behave

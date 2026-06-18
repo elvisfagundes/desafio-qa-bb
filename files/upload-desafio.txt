@@ -1,0 +1,2 @@
+Arquivo utilizado no desafio técnico para QA.
+Este arquivo e versionado no projeto para validar o fluxo de upload do Practice Form.
